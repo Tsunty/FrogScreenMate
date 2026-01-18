@@ -1,0 +1,74 @@
+<RCC>
+    <qresource prefix="/">
+        <file>asset/frog_green_sprites/idle/idle_0.png</file>
+        <file>asset/frog_green_sprites/idle/idle_1.png</file>
+
+        <file>asset/frog_green_sprites/croak/croak_0.png</file>
+        <file>asset/frog_green_sprites/croak/croak_1.png</file>
+        <file>asset/frog_green_sprites/croak/croak_2.png</file>
+        <file>asset/frog_green_sprites/croak/croak_3.png</file>
+        <file>asset/frog_green_sprites/croak/croak_4.png</file>
+        <file>asset/frog_green_sprites/croak/croak_5.png</file>
+        <file>asset/frog_green_sprites/croak/croak_6.png</file>
+        <file>asset/frog_green_sprites/croak/croak_7.png</file>
+
+        <file>asset/frog_green_sprites/jump/jump_0.png</file>
+        <file>asset/frog_green_sprites/jump/jump_1.png</file>
+        <file>asset/frog_green_sprites/jump/jump_2.png</file>
+        <file>asset/frog_green_sprites/jump/jump_3.png</file>
+        <file>asset/frog_green_sprites/jump/jump_4.png</file>
+        <file>asset/frog_green_sprites/jump/jump_5.png</file>
+
+        <file>asset/frog_green_sprites/wtf/wtf_0.png</file>
+        <file>asset/frog_green_sprites/wtf/wtf_1.png</file>
+        <file>asset/frog_green_sprites/wtf/wtf_2.png</file>
+        <file>asset/frog_green_sprites/wtf/wtf_3.png</file>
+
+        <file>asset/frog_green_sprites/hookah/sit/sit_0.png</file>
+        <file>asset/frog_green_sprites/hookah/sit/sit_1.png</file>
+        <file>asset/frog_green_sprites/hookah/sit/sit_2.png</file>
+        <file>asset/frog_green_sprites/hookah/sit/sit_3.png</file>
+        <file>asset/frog_green_sprites/hookah/sit/sit_4.png</file>
+        <file>asset/frog_green_sprites/hookah/sit/sit_5.png</file>
+        <file>asset/frog_green_sprites/hookah/sit/sit_6.png</file>
+
+        <file>asset/frog_green_sprites/hookah/smoke/smoke_0.png</file>
+        <file>asset/frog_green_sprites/hookah/smoke/smoke_1.png</file>
+        <file>asset/frog_green_sprites/hookah/smoke/smoke_2.png</file>
+        <file>asset/frog_green_sprites/hookah/smoke/smoke_3.png</file>
+        <file>asset/frog_green_sprites/hookah/smoke/smoke_4.png</file>
+        <file>asset/frog_green_sprites/hookah/smoke/smoke_5.png</file>
+        <file>asset/frog_green_sprites/hookah/smoke/smoke_6.png</file>
+        <file>asset/frog_green_sprites/hookah/smoke/smoke_7.png</file>
+        <file>asset/frog_green_sprites/hookah/smoke/smoke_8.png</file>
+        <file>asset/frog_green_sprites/hookah/smoke/smoke_9.png</file>
+
+        <file>asset/frog_green_sprites/rps/rps_0.png</file>
+        <file>asset/frog_green_sprites/rps/rps_1.png</file>
+        <file>asset/frog_green_sprites/rps/rps_2.png</file>
+        <file>asset/frog_green_sprites/rps/rps_3.png</file>
+        <file>asset/frog_green_sprites/rps/rps_4.png</file>
+        <file>asset/frog_green_sprites/rps/rps_5.png</file>
+
+        <file>asset/rps_sprites/paper_0.png</file>
+        <file>asset/rps_sprites/paper_1.png</file>
+        <file>asset/rps_sprites/paper_2.png</file>
+        
+        <file>asset/rps_sprites/scissors_0.png</file>
+        <file>asset/rps_sprites/scissors_1.png</file>
+        <file>asset/rps_sprites/scissors_2.png</file>
+        
+        <file>asset/rps_sprites/rock_0.png</file>
+        <file>asset/rps_sprites/rock_1.png</file>
+        <file>asset/rps_sprites/rock_2.png</file>
+        
+        <file>asset/sounds/croak.wav</file>
+        <file>asset/sounds/smoking.wav</file>
+        <file>asset/sounds/poop.wav</file>
+
+        <file>asset/poop_sprites/sprite_0.png</file>
+        <file>asset/poop_sprites/sprite_1.png</file>
+        <file>asset/poop_sprites/sprite_2.png</file>
+        <file>asset/poop_sprites/sprite_3.png</file>
+    </qresource>
+</RCC>
